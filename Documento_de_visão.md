@@ -9,4 +9,29 @@ Demandas muita altas e desorganização.
 |o que afeta  |descrever o que afeta,quem afeta.|
 | O impacto do problema| que "prejuízos causa.|
 | Uma solução seria| descreva a sua solução.|
+2.2 Problemas a serem resolvidos 
+
+
+
+
+
+
+
+
+##3 Descrição da parte interessada e do usuário
+3.1 Resumo das partes interessadas 
+
+
+
+
+3.2 Resumo do usuário 
+
+
+
+
+
+
+
+##4 Visão Geral do produto
+4.1
 
