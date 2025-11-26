@@ -18,7 +18,7 @@ Demandas muita altas e desorganização.
 
 
 
-##3 Descrição da parte interessada e do usuário
+## 3.Descrição da parte interessada e do usuário
 3.1 Resumo das partes interessadas 
 
 
@@ -32,6 +32,6 @@ Demandas muita altas e desorganização.
 
 
 
-##4 Visão Geral do produto
+## 4.Visão Geral do produto
 4.1
 
