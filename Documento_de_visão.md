@@ -5,6 +5,7 @@
 2.1 Instrução do Problema
 Demandas muita altas e desorganização.
 
+|————————————-||——————————————————-|
 |o problema é |descrever o problema|
 |o que afeta  |descrever o que afeta,quem afeta.|
 | O impacto do problema| que "prejuízos causa.|
@@ -33,5 +34,7 @@ Demandas muita altas e desorganização.
 
 
 ## 4.Visão Geral do produto
-4.1
+4.1 Perpectiva do Produto 
+4.2 Resumo dos recursos 
+## 5.Recursos do produto( funcionalidades)
 
