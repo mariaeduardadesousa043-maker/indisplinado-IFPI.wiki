@@ -7,10 +7,11 @@ em questão é a dificuldade dos docentes ao tentar aplicar advertências à dis
 #2.Introdução do problemas 
 |    |      |
 |----|------|
-|**O problema é**|descrever.|
+|**O problema é**||
 |**o que afeta**|descrever o que afeta,quem afeta.|
 |**O impacto do problema é**|que"prejuizos" causa.
 |**Uma solução seria**|descreve a sua solução.
+
 ##2.1Intrucao do problema 
 ##2.2 Problema a serem resolvidos 
 |    |      |
