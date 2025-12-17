@@ -1,13 +1,12 @@
 # 1.Escopo do projeto 
-delimitar as características do projeto.Descrevar do que se trata,deixando claro o contexto.
-
+Delimitar as características do projeto.Descrevar do que se trata,deixando claro o contexto.
 O projeto tem o objetivo de sanar o problema que os docentes do Instituto Federal do Piaui (IFPI),
 Campus Angical do Piauí tem. O problena
 em questão é a dificuldade dos docentes ao tentar aplicar advertências à discentes. O professor, ao tentar exerce o seu poder de restre da sala, tem que enfrentar algumas burocracias
 #2.Introdução do problemas 
 |    |      |
 |----|------|
-|**O problema é**||
+|**O problema é**|descrever o problema|
 |**o que afeta**|descrever o que afeta,quem afeta.|
 |**O impacto do problema é**|que"prejuizos" causa.
 |**Uma solução seria**|descreve a sua solução.
@@ -18,7 +17,7 @@ em questão é a dificuldade dos docentes ao tentar aplicar advertências à dis
  
 # 2.2 Problema a serem resolvidos
  
-|    |      |
+|----|------|
 |----|------|
 |----|------|
 
@@ -26,23 +25,28 @@ em questão é a dificuldade dos docentes ao tentar aplicar advertências à dis
 
 3.1 Resumo das Partes interessadas
 
+
 |Nome|Descricrição|Função|
 |----|------------|------|
-|time de gerenciamento|grupo de alunos de aps do ifpi-campus Angical|gerencimento de projeto e dos membros do time de desenvolvimemto,assim como cliente para definição de requisitos|
 
 3.2 Resumos dos usuários 
 
-|------|--------------|
-|Nome|Descrição-----|
+|Nome  |Descrição|
 |Alunos|Ter acesso as INFRAÇÕES DISPLINARES|
-|---------|-----------|
+|------|--------------------------------|
 
 
 # 4.Visão Geral do Produto 
+
 4.1 Perspectiva do Produto
 
 4.2 Resumo dos recursos
+
 # 5.Recursos de Produto(funcionalidade)
+
+|Recurso|Descrição |
+|-------|----------|
+
 # 6.Casos de Uso
 6.1 Diagrama de Casos de Uso
 
