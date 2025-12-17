@@ -25,13 +25,13 @@ em questão é a dificuldade dos docentes ao tentar aplicar advertências à dis
 
 3.1 Resumo das Partes interessadas
 
-
+|----|------------|------|
 |Nome|Descricrição|Função|
 |----|------------|------|
 
 3.2 Resumos dos usuários 
-
-|Nome  |Descrição|
+  
+| Nome|Descrição|
 |Alunos|Ter acesso as INFRAÇÕES DISPLINARES|
 |------|--------------------------------|
 
