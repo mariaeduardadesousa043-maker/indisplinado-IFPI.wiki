@@ -3,40 +3,28 @@
 Este projeto tem como objetivo delimitar e descrever as características de um **Sistema de Gestão de Infrações Disciplinares** voltado para o Instituto Federal do Piauí (IFPI), Campus Angical do Piauí. O sistema visa sanar as dificuldades enfrentadas pelos docentes no processo de aplicação de advertências aos discentes,Atualmente, ao tentar exercer seu poder de gestão e controle da sala de aula, o professor enfrenta diversas **burocracias**, como excesso de formulários, falta de padronização e demora no registro e acompanhamento das infrações. O projeto propõe uma solução informatizada que torne esse processo mais ágil, organizado e transparente.
 
 ---
-
 # 2. Introdução do Problema
 
-## 2.1 Descrição do Problema
+| **O problema é**            | Os professores têm dificuldades em aplicar advertências aos alunos devido à burocracia e complicação do processo.                                                         |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **O que afeta**             | Afeta diretamente os professores e os alunos. Os professores não conseguem agir rapidamente quando necessário, e os alunos podem não entender a seriedade da advertência. |
+| **Quem afeta**              | Afeta professores e alunos do IFPI Campus Angical, mas também pode impactar toda a comunidade escolar.                                                                    |
+| **O impacto do problema é** | O impacto é que a disciplina nas salas de aula se torna mais difícil, já que o processo é lento e complicado. Isso prejudica o ambiente de aprendizado.                   |
+| **Uma solução seria**       | Criar um sistema digital simples onde os professores podem registrar advertências de forma rápida e sem burocracia.                                                       |
 
-O problema central consiste na **dificuldade dos docentes em registrar, acompanhar e aplicar advertências disciplinares** aos alunos. O processo atual é majoritariamente manual ou descentralizado, o que gera retrabalho e falhas no controle das informações.
+# 2.1 Introdução do Problema
 
-### O que o problema afeta
+Atualmente, os professores do IFPI Campus Angical enfrentam um problema sério: a dificuldade em aplicar advertências aos alunos. O processo de aplicação de advertências é demorado e cheio de etapas burocráticas. Isso faz com que os professores percam tempo e não consigam agir de maneira rápida e eficiente quando um aluno se comporta mal. O objetivo desse projeto é facilitar esse processo, criando uma ferramenta digital simples.
 
-* Afeta diretamente os **docentes**, que perdem tempo com burocracias;
-* Afeta os **alunos**, que muitas vezes não têm clareza sobre advertências aplicadas;
-* Afeta a **coordenação**, que encontra dificuldades para acompanhar o histórico disciplinar.
+# 2.2 Problemas a Serem Resolvidos
 
-### Impacto do Problema
+| **Problema**                              | **Descrição**                                                                                                                 |
+| ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **Burocracia excessiva**                  | O processo para aplicar uma advertência é muito longo, com muitas etapas, o que torna tudo mais lento.                        |
+| **Dificuldade no controle de disciplina** | A falta de uma forma rápida de registrar advertências dificulta o controle do comportamento dos alunos.                       |
+| **Ambiente desorganizado**                | Quando os professores não conseguem aplicar advertências de maneira eficiente, o ambiente da sala de aula fica desorganizado. |
 
-* Atraso na aplicação de medidas disciplinares;
-* Falta de histórico confiável das infrações;
-* Sensação de impunidade e desorganização;
-* Prejuízo ao ambiente acadêmico e à disciplina institucional.
 
-### Possível Solução
-
-Uma solução viável é o desenvolvimento de um **sistema informatizado** que permita:
-
-* Registrar infrações de forma padronizada;
-* Acompanhar o status das advertências;
-* Garantir transparência e acesso às informações conforme o perfil do usuário.
-
-## 2.2 Problemas a Serem Resolvidos
-
-* Dificuldade no registro de infrações;
-* Falta de controle do histórico disciplinar;
-* Excesso de burocracia nos processos;
-* Comunicação ineficiente entre docentes, coordenação e alunos.
 
 ---
 
@@ -87,36 +75,52 @@ O sistema será uma aplicação web institucional, integrada ao ambiente acadêm
 
 ---
 
-# 6. Casos de Uso
+# 6. Restrições
+# 6.1 Restrições de Design
 
-## 6.1 Diagrama de Casos de Uso
+O sistema precisa ser fácil de usar e funcionar bem em diferentes dispositivos (computadores, celulares e tablets).
 
-Representa graficamente as interações entre usuários e o sistema, evidenciando as principais funcionalidades.
+A interface precisa ser simples e clara, para que os professores não encontrem dificuldades para registrar advertências.
 
-## 6.2 Fluxo de Casos de Uso
+# 6.2 Restrições de Segurança
 
-1. O docente registra uma infração;
-2. A coordenação analisa o registro;
-3. Uma penalidade pode ser aplicada;
-4. O aluno visualiza a infração e a penalidade.
+O sistema deve garantir a segurança dos dados dos alunos e professores, protegendo informações pessoais e evitando acessos não autorizados.
 
----
+Os usuários (professores e alunos) só poderão acessar o sistema com login e senha, garantindo que apenas as pessoas autorizadas possam fazer uso da plataforma.
+
+# 6.2 Restrições de Segurança
+Os dados das advertências e do comportamento dos alunos devem ser protegidos e não podem ser alterados sem a devida autorização.
+
+O sistema deve usar métodos de autenticação seguros, como senhas fortes e, se necessário, autenticação em dois fatores para garantir a segurança das informações.
+ 
+# 6.3 Restrições de Metodologia (Processos e Ferramentas)
+
+A metodologia ágil será usada para desenvolver o sistema, permitindo que ele seja criado e melhorado de forma rápida e eficiente.
+
+O sistema será construído com ferramentas compatíveis com a infraestrutura tecnológica já existente no IFPI.
 
 # 7. Restrições
+# 7.1 Restrições de Design
 
-## 7.1 Restrições de Design
+A interface do sistema deve ser simples e intuitiva, facilitando a navegação para todos os usuários, desde os professores até os alunos e a coordenação.
 
-* Interface simples e intuitiva;
-* Compatibilidade com navegadores modernos.
+O sistema deve ser compatível com navegadores modernos, como Google Chrome, Mozilla Firefox e Microsoft Edge, garantindo acessibilidade e funcionalidade em diferentes plataformas.
 
-## 7.2 Restrições de Segurança
+# 7.2 Restrições de Segurança
 
-* Controle de acesso por perfil de usuário;
-* Proteção de dados sensíveis;
-* Autenticação obrigatória.
+O sistema terá controle de acesso baseado no perfil de usuário (docente, aluno, coordenação), garantindo que cada um tenha acesso apenas às funcionalidades relevantes para sua função.
 
-## 7.3 Restrições de Metodologia (Processos e Ferramentas)
+Todos os dados sensíveis (como informações pessoais dos alunos) devem ser protegidos de forma segura, com criptografia adequada.
 
-* Desenvolvimento incremental;
-* Uso de ferramentas gratuitas ou institucionais;
-* Adoção de boas práticas de engenharia de software.
+Autenticação obrigatória: Usuários precisam realizar login para acessar o sistema, com uso de login e senha para garantir que somente pessoas autorizadas possam acessar informações confidenciais.
+
+# 7.3 Restrições de Metodologia (Processos e Ferramentas)
+
+O desenvolvimento do sistema seguirá uma metodologia incremental, onde as funcionalidades serão entregues em etapas, permitindo ajustes ao longo do processo.
+
+O uso de ferramentas gratuitas ou institucionais será priorizado, aproveitando as soluções já disponíveis no IFPI e evitando custos extras.
+
+A equipe de desenvolvimento adota boas práticas de engenharia de software, como testes contínuos, revisões de código e documentação, para garantir que o sistema seja confiável e de fácil manutenção.
+
+
+
