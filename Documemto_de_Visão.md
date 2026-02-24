@@ -1,6 +1,6 @@
 # 1. Escopo do Projeto
 
-Este projeto tem como objetivo delimitar e descrever as características de um **Sistema de Gestão de Infrações Disciplinares** voltado para o Instituto Federal do Piauí (IFPI), Campus Angical do Piauí. O sistema visa [text](url)as dificuldades enfrentadas pelos docentes no processo de aplicação de advertências aos discentes,Atualmente, ao tentar exercer seu poder de gestão e controle da sala de aula, o professor enfrenta diversas **burocracias**, como excesso de formulários, falta de padronização e demora no registro e acompanhamento das infrações. O projeto propõe uma solução informatizada que torne esse processo mais ágil, organizado e transparente.
+Este projeto tem como objetivo delimitar e descrever as características de um **Sistema de Gestão de Infrações Disciplinares** voltado para o Instituto Federal do Piauí (IFPI), Campus Angical do Piauí. O sistema visa as dificuldades enfrentadas pelos docentes no processo de aplicação de advertências aos discentes,Atualmente, ao tentar exercer seu poder de gestão e controle da sala de aula, o professor enfrenta diversas **burocracias**, como excesso de formulários, falta de padronização e demora no registro e acompanhamento das infrações. O projeto propõe uma solução informatizada que torne esse processo mais ágil, organizado e transparente.
 
 ---
 # 2. Introdução do Problema
